@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "permitted-scraper"
+version = "0.5.0"
+description = "Extract structured records from trusted HTML and authorized web pages"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Ilya Nozary"}]
+keywords = ["playwright", "web-scraping", "javascript", "data-extraction", "jsonl"]
+requires-python = ">=3.10"
+dependencies = ["playwright>=1.48,<2", "protego>=0.3,<1"]
+
+[project.scripts]
+permitted-scraper = "permitted_scraper.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.urls]
+Repository = "https://github.com/ilyanozary/permitted-scraper"
+Issues = "https://github.com/ilyanozary/permitted-scraper/issues"
