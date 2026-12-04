@@ -1,0 +1,6 @@
+include PORTFOLIO.md
+recursive-include examples *.py *.html *.json
+recursive-include tests *.py
+
+include CHANGELOG.md CONTRIBUTING.md
+include docs/banner.svg

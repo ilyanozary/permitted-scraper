@@ -1,0 +1,8 @@
+{
+  "rows": ".product",
+  "fields": {
+    "name": "h2",
+    "price": ".price",
+    "path": {"selector": "a", "attribute": "href"}
+  }
+}

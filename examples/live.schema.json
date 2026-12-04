@@ -1,0 +1,9 @@
+{
+  "rows": "#catalog .product",
+  "ready": "#catalog[data-ready='true']",
+  "fields": {
+    "name": "h2",
+    "price": ".price",
+    "path": { "selector": "a", "attribute": "href" }
+  }
+}

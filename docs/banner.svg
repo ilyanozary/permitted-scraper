@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
+  <title id="title">Permitted Scraper</title>
+  <desc id="desc">A Python and Playwright library by Ilya Nozary. Render, select, export.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101525"/><stop offset="1" stop-color="#122a34"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="998" height="278" rx="24" fill="url(#background)" stroke="#2b4853" stroke-width="2"/>
+  <path d="M624 1v278" stroke="#2b4853" stroke-width="2"/>
+  <rect x="42" y="37" width="213" height="31" rx="15" fill="#163a3c" stroke="#3b7c77"/>
+  <g font-family="ui-monospace,Menlo,Consolas,monospace">
+    <text x="58" y="58" font-size="15" fill="#8debd0">PYTHON · PLAYWRIGHT</text>
+    <text x="42" y="124" font-size="46" font-weight="700" fill="#f3f8fa">Permitted Scraper</text>
+    <text x="43" y="163" font-size="18" fill="#b9ccd5">From rendered pages to structured records.</text>
+    <text x="43" y="227" font-size="16" fill="#8debd0">BUILT BY ILYA NOZARY</text>
+    <rect x="654" y="45" width="310" height="189" rx="15" fill="#0b1720" stroke="#3b555e"/>
+    <circle cx="676" cy="68" r="4" fill="#8debd0"/>
+    <circle cx="691" cy="68" r="4" fill="#4a7078"/>
+    <circle cx="706" cy="68" r="4" fill="#344b55"/>
+    <text x="675" y="112" font-size="17" fill="#8debd0">01  render</text>
+    <text x="675" y="152" font-size="17" fill="#9ebce7">02  select with a schema</text>
+    <text x="675" y="192" font-size="17" fill="#f4cb90">03  export JSONL or CSV</text>
+  </g>
+</svg>
